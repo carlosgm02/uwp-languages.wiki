@@ -22,6 +22,6 @@ Here you will find a beginner guide for creating apps using the existing samples
 
 - **Python**: Developed around year 1991 by Guido van Rossum, _Python_ is an interpreted, high-level, general-purpose programming language. It is supported in Visual Studio with UWP (only IoT) compiling and targeting and complete UWP compiling and targeting support thanks to Python.NET integration.
 
-- **Oxygene**:
+- **Oxygene**: Developed around year 2005 by RemObjects Software, _Oxygene_ is an object-oriented programming language and provides language-level support for some features of parallel programming. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements Compiler integration.
 
-- **Gold**:
+- **Gold**: Still in development by RemObjects Software, _Gold_ is a Multi-paradigm: concurrent, functional, imperative, object-oriented programming language based on the Go programming language. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements Compiler integration.
