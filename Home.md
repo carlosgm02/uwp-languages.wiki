@@ -12,8 +12,10 @@ Here you will find a beginner guide for creating apps using the existing samples
 
 - **TS**: Developed around year 2012 by Microsoft, _TypeScript_ is an open-source programming language with multi-paradigm: scripting, object-oriented, structured, imperative, functional, and generic programming features. It is a strict syntactical superset of JavaScript, and adds optional static typing to the language. It is included in Visual Studio with native UWP compiling and targeting.
 
-- **F#**: Developed around year by Microsoft and The F# Software Foundation, _F Sharp_ is a strongly typed, multi-paradigm programming language that encompasses functional, imperative, and object-oriented programming methods. It is supported by Xamarin and therefore it has native UWP compiling and targeting.
+- **F#**: Developed around year 2005 by Microsoft and The F# Software Foundation, _F Sharp_ is a strongly typed, multi-paradigm programming language that encompasses functional, imperative, and object-oriented programming methods. It is supported by Xamarin and therefore it has native UWP compiling and targeting.
 
 - **Obj-C**: Designed around year 1984 by Tom Love and Brad Cox, _Objective-C_ is a general-purpose, object-oriented programming language that adds Smalltalk-style messaging to the C programming language. It is supported in Visual Studio with UWP compiling and targeting thanks to the Windows Bridge for iOS.
 
-- **Java**:
+- **Java**: Developed by Sun Microsystems (now owned by Oracle Corporation) and designed by James Gosling, _Java_ is a general-purpose computer-programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements Compiler or Codename One integration.
+
+- **Swift**: 
