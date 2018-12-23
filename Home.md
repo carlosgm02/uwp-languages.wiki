@@ -8,4 +8,4 @@ Here you will find a beginner guide for creating apps using the existing samples
 
 - **VB.NET**: Developed around year 2001 by Microsoft, Visual Basic (.NET) is a multi-paradigm, object-oriented programming language, implemented on the .NET Framework and it is the original Visual Basic language successor. It is included in Visual Studio with native UWP compiling and targeting.
 
-- **JS**: 
+- **JS**: Developed around year 1995 by Netscape, Mozilla and Ecma, JavaScript is a high-level, interpreted programming language that conforms to the ECMAScript specification. It is characterized as dynamic, weakly typed, prototype-based and multi-paradigm. It is included in Visual Studio with native UWP compiling and targeting.
