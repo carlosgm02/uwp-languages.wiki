@@ -2,7 +2,7 @@ Welcome to the **Universal Windows Platform Samples** wiki!
 Here you will find a beginner guide for creating apps using the existing samples/templates in the twelve programming languages that can compile code to the Universal Windows Platform.
 
 ## What is the UWP?
-Universal Windows Platform is an open source API created by Microsoft. This platform was first introduced in Windows 8 as the Windows default app platform with the name of _WinRT_ (later renamed to UWP). Its purpose is to allow developers to create apps that will potentially run on multiple Windows 10 types of devices (PC, Mobile, Xbox One, HoloLens, IoT, Hub) without the need to be re-written for each. UWP API replaces Win32 API as default app platform.
+Universal Windows Platform is an open source API created by Microsoft. This platform was first introduced in Windows 8 as the Windows default app platform with the name of _WinRT_ (later renamed to UWP). Its purpose is to allow developers to create apps that will potentially run on multiple Windows 10 types of devices (PC, Mobile, Xbox One, HoloLens, IoT, Hub) without the need to be re-written for each. UWP API replaces Win32 API as the default app platform.
 
 ## Supported Programming Languages
 - **C#**: Developed around year 2000 by Microsoft within its .NET initiative, _C Sharp_ is a general-purpose, multi-paradigm programming language with strong typing and it's imperative, declarative, functional, generic, object-oriented (class-based), and component-oriented. It is included in Visual Studio with native UWP compiling and targeting.
