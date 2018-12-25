@@ -16,7 +16,7 @@ Here you will find a beginner guide for creating apps using the existing samples
 
 - **Obj-C**: Designed around year 1984 by Tom Love and Brad Cox, _Objective-C_ is a general-purpose, object-oriented programming language that adds Smalltalk-style messaging to the C programming language. It is supported in Visual Studio with UWP compiling and targeting thanks to the Windows Bridge for iOS.
 
-- **Java**: Developed by Sun Microsystems (now owned by Oracle Corporation) and designed by James Gosling, _Java_ is a general-purpose computer-programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is supported in Visual Studio with UWP compiling and targeting thanks to Codename One integration.
+- **Java**: Developed around year 1995 by Sun Microsystems (now owned by Oracle Corporation) and designed by James Gosling, _Java_ is a general-purpose computer-programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is supported in Visual Studio with UWP compiling and targeting thanks to Codename One integration.
 
 - **Swift**: Developed around year 2014 by Apple Inc., _Swift_ is a compiled programming language, Multi-paradigm: protocol-oriented, object-oriented, functional, imperative, and block structured. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements integration.
 
