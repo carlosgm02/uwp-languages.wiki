@@ -18,7 +18,7 @@ Here you will find a beginner guide for creating apps using the existing samples
 
 - **Java**: Developed by Sun Microsystems (now owned by Oracle Corporation) and designed by James Gosling, _Java_ is a general-purpose computer-programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is supported in Visual Studio with UWP compiling and targeting thanks to Codename One integration.
 
-- **Swift**: Developed around year 2014 by Apple Inc., _Swift_ is a compiled programming language, Multi-paradigm: protocol-oriented, object-oriented, functional, imperative, and block structured. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements Compiler integration.
+- **Swift**: Developed around year 2014 by Apple Inc., _Swift_ is a compiled programming language, Multi-paradigm: protocol-oriented, object-oriented, functional, imperative, and block structured. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements integration.
 
 - **Python**: Developed around year 1991 by Guido van Rossum, _Python_ is an interpreted, high-level, general-purpose programming language. It is supported in Visual Studio with IoT UWP compiling and targeting and complete UWP compiling and targeting support thanks to CPython or IronPython integration.
 
