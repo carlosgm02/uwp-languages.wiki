@@ -35,5 +35,5 @@ Universal Windows Platform is an open source API created by Microsoft. This plat
 - **Windows 10**: UWP added loads of new APIs, features, windowing and UI, as well as compiling for x64 and ARM64 and support for more programming languages. It was first spotted on build 9926 and continued to evolve on builds 10080, 10240, 15063 and 16299, where the latest public build is 17763. This version is available on Windows 10 (PC, Mobile, IoT, Xbox One, HoloLens and Hub) and it's the current/latest one.
 
 ## Requirements
-- For **WinRT** (W8+) app development: Visual Studio 2013 or 2015, OS: Windows 8/8.1/10.
-- For **UWP** (W10+) app development: Visual Studio 2017 or 2019, OS: Windows 10 or macOS Mojave.
+- For **WinRT** (W8+) app development: Visual Studio 2012, 2013 or 2015, OS: Windows 8/8.1/10.
+- For **UWP** (W10+) app development: Visual Studio 2015, 2017 or 2019, OS: Windows 10 or macOS Sierra.
