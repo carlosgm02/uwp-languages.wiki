@@ -30,6 +30,10 @@ Universal Windows Platform is an open source API created by Microsoft. This plat
 - **Gold**: Still in development by RemObjects Software, _Gold_ is a Multi-paradigm: concurrent, functional, imperative, object-oriented programming language based on the Go programming language. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements integration.
 
 ## SDK Versions
-- **Windows 8:** WinRT was first spotted on Windows 8 build 7850. Then, it would evolve with builds 7927, 8102, 8250 and 8400. The final release, build 9200, adds the first public WinRT release. This version was only available on Windows.
-- **Windows 8.1:** WinRT 8.1 added new features, which were released publicly on build 9600. Since the platform was made available on Windows Phone too, it's the first true universal platform version. This version is available since Windows 8.1 and Windows Phone 8.1. 
-- **Windows 10:** UWP added loads of new APIs, features, windowing and UI, as well as compiling for x64 and ARM64 and support for more programming languages. It was first spotted on build 9926 and continued to evolve on builds 10080, 10240, 15063 and 16299, where the latest public build is 17763. This version is available on Windows 10 (PC, Mobile, IoT, Xbox One, HoloLens and Hub) and it's the current/latest one.
+- **Windows 8**: WinRT was first spotted on Windows 8 build 7850. Then, it would evolve with builds 7927, 8102, 8250 and 8400. The final release, build 9200, adds the first public WinRT release. This version was only available on Windows.
+- **Windows 8.1**: WinRT 8.1 added new features, which were released publicly on build 9600. Since the platform was made available on Windows Phone too, it's the first true universal platform version. This version is available since Windows 8.1 and Windows Phone 8.1. 
+- **Windows 10**: UWP added loads of new APIs, features, windowing and UI, as well as compiling for x64 and ARM64 and support for more programming languages. It was first spotted on build 9926 and continued to evolve on builds 10080, 10240, 15063 and 16299, where the latest public build is 17763. This version is available on Windows 10 (PC, Mobile, IoT, Xbox One, HoloLens and Hub) and it's the current/latest one.
+
+## Requirements
+- For **WinRT** (W8+) app development: Visual Studio 2013 or 2015, OS: Windows 8/8.1/10.
+- For **UWP** (W10+) app development: Visual Studio 2017 or 2019, OS: Windows 10 or macOS Mojave.
