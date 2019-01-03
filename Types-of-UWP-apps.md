@@ -1,1 +1,1 @@
-There are three Universal Windows Platform app types (_which all those have different project structures_): Default UWP apps, Background UWP apps and Console UWP apps.
+There are three Universal Windows Platform app types (_which have different project structures_): Default UWP apps, Background UWP apps and Console UWP apps.
