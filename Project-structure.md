@@ -1,1 +1,0 @@
-The structure of a Universal Windows Platform project is the same for almost all programming languages (Java and Objective-C have different structures, _the last one not differing too much from the others_).
