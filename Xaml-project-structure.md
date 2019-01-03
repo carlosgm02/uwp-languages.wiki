@@ -3,7 +3,7 @@ A Universal Windows Platform XAML project is the one used for Default UWP app cr
 Structure is the same for almost all programming languages (Java and Objective-C have different structures, _the last one not differing too much from the others_).
 
 ## Files in the project
-This files and folders are inside a Default UWP app project:
+These files and folders are inside a Default UWP app project:
 * **References**: This project folder includes dlls that are added to the project from local or internet sources, Nuget packages, app dependencies and UWP extensions.
 * **Properties**: This folder contains the AssemblyInfo.(file extension of the programming language, for example .cs from C#) file and Default.rd.xml file.
 * **Assets**: This folder has all the assets (media) of the app. By default, the manifest file references to this folder for the tile icons, app list icons, splash screen image and the app icon.
