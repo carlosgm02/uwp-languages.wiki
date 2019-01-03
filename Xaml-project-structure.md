@@ -27,8 +27,11 @@ These are the types of references:
 
 * **App dependencies**: These are the non-Nuget packages automatically added to new UWP projects, like the _Universal Windows Platform_ dependency.
 
-* **Added DLL libraries**: These are external libraries in .dll format which are referenced from local storage. Example of a .dll reference is the one of _Echoes.dll_, which is needed for Swift and Oxygene projects.
+* **Added DLL libraries**: These are external libraries in .dll format which are referenced from local storage. Example of a .dll reference is the _Echoes.dll_, which is needed for Swift and Oxygene projects.
 
 * **UWP extensions**: The UWP extensions are libraries/packages that have specific extensions for the UWP, like the _Mobile Extensions for the UWP_.
 
 ## Properties
+This folder contains the _AssemblyInfo.(x)_ and _Default.rd.xml_ files.
+
+* **AssemblyInfo.(_x_)**: 
