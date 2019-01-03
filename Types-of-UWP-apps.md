@@ -1,0 +1,1 @@
+There are three kinds of Universal Windows Platform apps (_which all those have different project structures_): Normal UWP apps, Background UWP apps and Console UWP apps. 
