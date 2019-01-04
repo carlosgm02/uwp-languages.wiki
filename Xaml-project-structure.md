@@ -440,4 +440,4 @@ The file extension changes depending on the programming language project. For ex
 ## _ProjectName_.sln
 This file is the Visual Studio solution file that references the projects included in the same solution and the main project for building/compiling.
 
-All the UWP projects are defined inside a solution (.sln) file, so in Visual Studio the project is shown like a subfolder inside of the solution folder.
+All the UWP projects are defined inside a solution (.sln) file, so in Visual Studio the project is shown like a subfolder inside the solution folder.
