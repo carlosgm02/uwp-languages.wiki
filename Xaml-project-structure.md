@@ -103,6 +103,18 @@ The default file has the class, references and requested default theme.
 </Application>
 ```
 
+If App.xaml had referenced AppStyles.xaml, this markup text would have been written before '_</Application>_' in order to specify new XAML controls styles.
+
+```xaml
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/AppStyles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+```
+
 ## App.xaml.(_x_)
 This class is a single instance that is present when the app is running. It specifies the startup, suspension, and launching of the app for creating the application windows.
 
@@ -134,7 +146,7 @@ uses
   Windows.UI.Xaml.Navigation;
 ```
 
-Then goes the specification of the methods that will be used in the class (_OnNavigationFailed_, _OnSuspending_ and _OnLaunched_)
+Then goes the definition of the methods that will be used in the class (_OnNavigationFailed_, _OnSuspending_ and _OnLaunched_).
 
 ```pascal
 type
@@ -157,7 +169,7 @@ begin
 end;
 ```
 
-Then the _OnLaunched_ method is written, which makes a UI control called a _Frame_,  that puts it into the window, and it tells the Frame to navigate to the MainPage. It can also customize titlebar and statusbar colors (defining ApplicationViewTitleBar and its colors after _Window.Activate_) or extend them (use CoreApplicationViewTitleBar and set the ExtendViewIntoTitleBar to true) into MainPage.xaml content.
+Then the _OnLaunched_ method is written, which makes a UI control called a _Frame_,  that puts it into the window, and it tells the Frame to navigate to the MainPage. It can also customize titlebar and statusbar colors (defining ApplicationViewTitleBar and its colors after _Window.Activate_) or extend them into MainPage content (using CoreApplicationViewTitleBar and setting the ExtendViewIntoTitleBar to true).
 
 ```pascal
 method App.OnLaunched(e: LaunchActivatedEventArgs);
@@ -204,3 +216,61 @@ end.
 ```
 
 ## MainPage.xaml
+This is the file that defines the UI for your app. Using XAML, elements can be added easily. Its code behind file, _MainPage.xaml.(x)_ helps MainPage.xaml by adding app logic and event handlers.
+
+The markup file defines where is the class, references, grids and the XAML controls content.
+
+```xaml
+<Page
+    x:Class="_ProjectName_.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:_ProjectName_"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    </Grid>
+</Page>
+```
+
+## MainPage.xaml.(_x_)
+This class has all the app logic and event handlers of the MainPage.
+
+It is coded in the selected programming language for the UWP application project, so if Visual Basic programming language is selected for the project, it will be called _MainPage.xaml.vb_.
+
+The file starts with the references. In the Visual Basic variant of the file, references begin with the 'Imports' word.
+
+```vb
+Imports System
+Imports System.Collections.Generic
+Imports Windows.UI.Core
+Imports Windows.UI.Xaml
+Imports Windows.UI.Xaml.Controls
+Imports Windows.UI.Xaml.Data
+Imports Windows.UI.Xaml.Media
+Imports Windows.UI.Xaml.Navigation
+
+Namespace Global._ProjectName_
+```
+
+Then the class defines '_InitializeComponent()_', with the same use than the one in _App.xaml.(x)_. And the app logic and event handlers are written before '_End Class_'.
+
+```vb
+Partial Public NotInheritable Class MainPage
+        Inherits Page
+
+        Public Shared Current As MainPage
+
+        Public Sub New()
+            Me.InitializeComponent()
+            Current = Me
+            SampleTitle.Text = FEATURE_NAME
+        End Sub
+
+End Class
+End Namespace
+```
+
+## Package.appxmanifest
