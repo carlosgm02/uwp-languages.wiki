@@ -1,6 +1,6 @@
 A Universal Windows Platform XAML project is the one used for Default UWP app creation. It has a group of needed files to work specifically for XAML, that runs in a normal window and visual design.
 
-Structure is the same for almost all programming languages (Java and Objective-C have different structures, _the last one not differing too much from the others_).
+Structure is the same for almost all programming languages (Java, JavaScript, TypeScript and Objective-C have different structures, _the last three not differing too much from the other languages_).
 
 ## Files in the project
 These files and folders are inside a Default UWP app project:
@@ -157,7 +157,7 @@ begin
 end;
 ```
 
-Then it's written the OnLaunched method, which makes a UI control called a _Frame_,  that puts it into the window, and it tells the Frame to navigate to the MainPage.
+Then the _OnLaunched_ method is written, which makes a UI control called a _Frame_,  that puts it into the window, and it tells the Frame to navigate to the MainPage. It can also customize titlebar and statusbar colors (defining ApplicationViewTitleBar and its colors after _Window.Activate_) or extend them (use CoreApplicationViewTitleBar and set the ExtendViewIntoTitleBar to true) into MainPage.xaml content.
 
 ```pascal
 method App.OnLaunched(e: LaunchActivatedEventArgs);
@@ -181,3 +181,26 @@ begin
   Window.Current.Activate();
 end;
 ```
+
+After _OnLaunched_, goes _OnNavigationFailed_ method, which states exceptions for a possible page failed navigation situation.
+
+```pascal
+method App.OnNavigationFailed(sender: Object; e: NavigationFailedEventArgs);
+begin
+  raise new Exception('Failed to load Page ' + e.SourcePageType.FullName);
+end;
+```
+
+And the last one is the _OnSuspending_ method, that defines what happens when the app is suspended.
+
+```pascal
+method App.OnSuspending(sender: Object; e: SuspendingEventArgs);
+begin
+  var deferral := e.SuspendingOperation.GetDeferral();
+  deferral.Complete();
+end;
+
+end.
+```
+
+## MainPage.xaml
