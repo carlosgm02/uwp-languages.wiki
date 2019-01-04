@@ -1,6 +1,6 @@
 A Universal Windows Platform XAML project is the one used for Default UWP app creation. It has a group of needed files to work specifically for XAML, that runs in a normal window and visual design.
 
-Structure is the same for almost all programming languages. Objective-C differs from the XAML structure only because it doesn't have  MainPage class, Javascript and Typescript use the Html structure, but Java uses another very different structure (a Non-XAML structure).
+Structure is the same for almost all programming languages. Objective-C differs from the XAML structure only because it doesn't have  MainPage class, then Javascript and Typescript use the Html structure, but Java uses another very different structure (a Non-XAML structure).
 
 ## Files in the project
 These files and folders are inside a Default UWP app project:
