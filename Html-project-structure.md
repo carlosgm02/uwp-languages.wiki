@@ -1,6 +1,6 @@
 A Universal Windows Platform HTML project is the one used for Web UWP app creation. It has a group of needed files to work specifically for HTML, that runs in a normal window and visual design.
 
-Structure is the same for JavaScript and TypeScript (the two only web scripting programming languages supported by the Universal Windows Platform). Actually, Web UWP apps are not naturally obfuscated, so the code will be available for everyone that has the APPX package.
+Structure is the same for JavaScript and TypeScript (the two only web scripting programming languages supported by the Universal Windows Platform), and it doesn't differ too much from the [XAML structure](https://github.com/Carlosgm02/uwp-samples/wiki/Xaml-project-structure/). Actually, Web UWP apps are not naturally obfuscated, so the code will be available for everyone that has the APPX package.
 
 ## Files in the project
 These files and folders are inside a Web UWP app project:
