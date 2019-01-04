@@ -34,8 +34,38 @@ These are the types of references:
 ## Properties
 This folder contains _AssemblyInfo.(x)_ and _Default.rd.xml_ files.
 
-* **AssemblyInfo.(_x_)**: This file has the basic assembly information of the UWP project, automatically written in the chosen programming language    
+* **AssemblyInfo.(_x_)**: This file has the basic assembly information of the UWP project, automatically written in the chosen programming language.
+
+* **Default.rd.xml**: This file has the directives of the project and the assembly name in a simple and little markup text.
+
+## AssemblyInfo.(_x_)
+It has the basic assembly information that will have the final generated _.exe_ file when the project is built. It is coded in the selected programming language for the UWP application project, so if Swift programming language is selected for the project, it will be called _AssemblyInfo.swift_.
+
+The file starts with the references. In the Swift variant of the file, references begin with the 'import' word.
 
 ```swift
-Import
+import System.Reflection
+import System.Runtime.CompilerServices
+import System.Runtime.InteropServices
+```
+
+Then it goes the assembly main information.
+
+```swift
+@assembly: AssemblyTitle("WebView")
+@assembly: AssemblyDescription("")
+@assembly: AssemblyConfiguration("")
+@assembly: AssemblyCompany("")
+@assembly: AssemblyProduct("_ProjectName_")
+@assembly: AssemblyCopyright("Copyright ©  20xx")
+@assembly: AssemblyTrademark("")
+@assembly: AssemblyCulture("")
+```
+
+And then the final assembly file version.
+
+```swift
+@assembly: AssemblyVersion("1.0.0.0")
+@assembly: AssemblyFileVersion("1.0.0.0")
+@assembly: ComVisible(false)
 ```
