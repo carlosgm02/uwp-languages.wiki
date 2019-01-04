@@ -437,4 +437,7 @@ Is the project file, which has the target properties, SDK versions, target compi
 
 The file extension changes depending on the programming language project. For example, a C# project will have _.csproj_ file extension.
 
-## 
+## _ProjectName_.sln
+This file is the Visual Studio solution file that references the projects included in the same solution and the main project for building/compiling.
+
+All the UWP projects are definded inside a solution (.sln) file, so in Visual Studio the project is seen as a subfolder of the solution folder.
