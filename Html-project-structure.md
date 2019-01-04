@@ -8,7 +8,7 @@ These files and folders are inside a Web UWP app project:
 * **References**: This project folder includes dlls that are added to the project from local or internet sources, Nuget packages, app dependencies and UWP extensions.
 * **Properties**: This folder contains the AssemblyInfo.(file extension of the programming language, for example .js from JavaScript) file, and Default.rd.xml file.
 * **Assets**: This folder has all the assets (media) of the app. By default, the manifest file references to this folder for the tile icons, app list icons, splash screen image and the app icon.
-* **App.html**: This file sets special window markup code from the App.html.(file extension of the programming language, for example .pas from Oxygene) file, declares the app default theme (light or dark) in the markup).
+* **App.html**: This file sets special window markup code from the App.html.(x) file, declares the app default theme (light or dark) in the markup).
 * **App.html.(_x_)**: Has the window and running properties, divided into _OnLaunched_, _OnNavigationFailed_ and _OnSuspending_ methods. Because it's a code file, it references libraries.
 * **MainPage.html**: This HTML file is the one that has the main visual design of the contents of the UWP application, everything in HTML controls. The code that the controls will run when used or clicked is specified in the MainPage.html.(file extension of the programming language, for example .ts from TypeScript).
 * **MainPage.html.(_x_)**: This code file has all the instructions of the app HTML controls. Because it's a code file, it references libraries.
