@@ -51,7 +51,7 @@ import System.Runtime.CompilerServices
 import System.Runtime.InteropServices
 ```
 
-Then it goes the assembly main information. The attributes can be information on the company, product, or even the languages it supports.
+Then it goes the assembly main information. The attributes can be information of the company, product, or even the languages it supports.
 
 ```swift
 @assembly: AssemblyTitle("_ProjectName_")
@@ -64,7 +64,7 @@ Then it goes the assembly main information. The attributes can be information on
 @assembly: AssemblyCulture("")
 ```
 
-And then the final assembly file version. The first number is major version, the second is minor version, the third is build number, and the fourth is revision.
+And then the assembly file version. The first number is major version, the second is minor version, the third is build number, and the fourth is revision.
 
 ```swift
 @assembly: AssemblyVersion("1.0.0.0")
@@ -73,3 +73,34 @@ And then the final assembly file version. The first number is major version, the
 ```
 
 ## Assets
+This folder has by default all the assets of the app. The folder includes the tile icons, app list icons, splash screen image and the app icon. New projects have default assets classification:
+
+* **LockScreenLogo**: Assets with this name are the ones shown in the Windows 10 lock screen, because of the notifications.
+
+* **SplashScreen**: These assets are the ones shown when the app is opened. They're basically the splash screen scales of the app.
+
+* **Square(_??x??_)Logo**: These assets are the square tile images, shown in the app list, taskbar, desktop and start menu/screen.
+
+* **Wide(_??x??_)Logo**: These assets are the wide tile images, shown in the start menu/screen, when tile is turned into wide mode.
+
+* **StoreLogo**: This image is the one shown in the Store or when the APPX package is opened with Windows 10 App Installer.
+
+## App.xaml
+This file represents the application itself. It creates the app windows from the _App.xaml.(x)_ as an instance that it's there all the time the app is running.
+
+The file can declare default theme (light or dark) written in a simple markup text, and can reference the location of other application resources files and dictionaries, for example the AppStyles.xaml (that has the customizable XAML controls styles written in markup text).
+
+The default file has the class, references and requested default theme.
+
+```xaml
+<Application
+    x:Class="_ProjectName_.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:_ProjectName_"
+    RequestedTheme="Light">
+
+</Application>
+```
+
+## App.xaml.(_x_)
