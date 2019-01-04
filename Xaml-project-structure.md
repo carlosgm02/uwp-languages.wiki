@@ -283,10 +283,7 @@ The manifest file starts with the main properties, which are the app version, de
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:mp="http://schemas.microsoft.com/appx/2014/phone/manifest"
-xmlns:desktop4="http://schemas.microsoft.com/appx/manifest/desktop/windows10/4"
-xmlns:iot2="http://schemas.microsoft.com/appx/manifest/iot/windows10/2"
-xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" IgnorableNamespaces="uap mp desktop4 iot2">
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:mp="http://schemas.microsoft.com/appx/2014/phone/manifest" xmlns:desktop4="http://schemas.microsoft.com/appx/manifest/desktop/windows10/4" xmlns:iot2="http://schemas.microsoft.com/appx/manifest/iot/windows10/2" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" IgnorableNamespaces="uap mp desktop4 iot2">
   <Identity Name="_Developer_._ProjectName_" Publisher="CN=_Developer_" Version="1.0.0.0" />
   <mp:PhoneIdentity PhoneProductId="x" PhonePublisherId="x" />
   <Properties>
@@ -332,7 +329,7 @@ After that, the '_Applications_' properties are set, with the name, visual asset
 To enable the extensions for _windows.protocol_ category which configures the launching URIs of the app, this markup code needs to be added before '_Application_' closing. Manifest also supports file extension association thanks to _windows.fileTypeAssociation_ category.
 
 ```xml
-            <Extensions>
+          <Extensions>
                 <uap:Extension Category="windows.protocol">
                   <uap:Protocol Name="prtcl">
                     <uap:Logo>Assets\StoreLogo.png</uap:Logo>
@@ -360,3 +357,37 @@ And the last one is the Capabilities category, which declares used OS capabiliti
 ```
 
 ## Project.json
+This file has the dependencies list, the app used framework and the runtimes list.
+
+The file begins with the dependencies list. Universal Windows Platform is the default dependency.
+
+```json
+{
+  "dependencies": {
+    "Microsoft.NETCore.UniversalWindowsPlatform": "5.1.0"
+  },
+```
+
+Then there's the used framework of the project.
+
+```json
+  "frameworks": {
+    "uap10.0": {}
+  },
+```
+
+And finally the runtimes list of the project.
+
+```json
+  "runtimes": {
+    "win10-arm": {},
+    "win10-arm-aot": {},
+    "win10-x86": {},
+    "win10-x86-aot": {},
+    "win10-x64": {},
+    "win10-x64-aot": {}
+  }
+}
+```
+
+## Project.lock.json
