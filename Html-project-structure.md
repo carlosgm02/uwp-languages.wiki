@@ -13,7 +13,7 @@ These files and folders are inside a Web UWP app project:
 * **MainPage.html**: This HTML file is the one that has the main visual design of the contents of the UWP application, everything in HTML controls. The code that the controls will run when used or clicked is specified in the MainPage.html.(file extension of the programming language, for example .ts from TypeScript).
 * **MainPage.html.(_x_)**: This code file has all the instructions of the app HTML controls. Because it's a code file, it references libraries.
 * **Package.appxmanifest**: Is the app manifest project file, which states the assets, app orientation, package name, app name, capabilities, app certificate, app version, and available tile images.
-* **msapp_error.html**: This file is the one that replaces the online content if the web app has content from an internet source and it can't be loaded (for example when there's no internet connection).
+* **msapp-error.html**: This file is the one that replaces the online content if the web app has content from an internet source and it can't be loaded (for example when there's no internet connection).
 * **WWAHost.exe**: This file is the one which executes the JavaScript and TypeScript code as the Web UWP app process launcher.
 * **Project.json**: This file has the dependencies list, used framework (default is _uap10.0_), and runtimes list.
 * **Project.lock.json**: Has the locked status, version number and targets of the app compiling.
