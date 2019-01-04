@@ -51,7 +51,7 @@ import System.Runtime.CompilerServices
 import System.Runtime.InteropServices
 ```
 
-Then it goes the assembly main information. The attributes can be information of the company, product, or even the languages it supports.
+Then goes the assembly main information. The attributes can be information of the company, product, or even the languages it supports.
 
 ```swift
 @assembly: AssemblyTitle("_ProjectName_")
@@ -77,7 +77,7 @@ This folder has by default all the assets of the app. The folder includes the ti
 
 * **LockScreenLogo**: Assets with this name are the ones shown in the Windows 10 lock screen, because of the notifications.
 
-* **SplashScreen**: These assets are the ones shown when the app is opened. They're basically the splash screen scales of the app.
+* **SplashScreen**: These assets are the ones shown when the app is opened. They're basically the splash screens of the app.
 
 * **Square(_??x??_)Logo**: These assets are the square tile images, shown in the app list, taskbar, desktop and start menu/screen.
 
@@ -104,3 +104,80 @@ The default file has the class, references and requested default theme.
 ```
 
 ## App.xaml.(_x_)
+This class is a single instance that is present when the app is running. It specifies the startup, suspension, and launching of the app for creating the application windows.
+
+It is coded in the selected programming language for the UWP application project, so if Oxygene programming language is selected for the project, it will be called _App.xaml.pas_.
+
+The file starts with the references. In the Oxygene variant of the file, reference collection begins with the 'uses' word.
+
+```pascal
+namespace _ProjectName_;
+
+interface
+
+uses
+  System,
+  System.Collections.Generic,
+  System.IO,
+  System.Linq,
+  System.Runtime.InteropServices.WindowsRuntime,
+  Windows.ApplicationModel,
+  Windows.ApplicationModel.Activation,
+  Windows.Foundation,
+  Windows.Foundation.Collections,
+  Windows.UI.Xaml,
+  Windows.UI.Xaml.Controls,
+  Windows.UI.Xaml.Controls.Primitives,
+  Windows.UI.Xaml.Data,
+  Windows.UI.Xaml.Input,
+  Windows.UI.Xaml.Media,
+  Windows.UI.Xaml.Navigation;
+```
+
+Then goes the specification of the methods that will be used in the class (_OnNavigationFailed_, _OnSuspending_ and _OnLaunched_)
+
+```pascal
+type
+  App = partial class(Application)
+  private
+    method OnNavigationFailed(sender: Object; e: NavigationFailedEventArgs);
+    method OnSuspending(sender: Object; e: SuspendingEventArgs);
+  protected
+    method OnLaunched(e: LaunchActivatedEventArgs); override;
+  public
+    constructor;
+  end;
+
+implementation
+
+constructor App;
+begin
+  self.InitializeComponent();
+  self.Suspending += OnSuspending;
+end;
+```
+
+Then it's written the OnLaunched method, which makes a UI control called a _Frame_,  that puts it into the window, and it tells the Frame to navigate to the MainPage.
+
+```pascal
+method App.OnLaunched(e: LaunchActivatedEventArgs);
+begin
+  {$ifdef DEBUG}
+  if System.Diagnostics.Debugger.IsAttached then begin
+    self.DebugSettings.EnableFrameRateCounter := true;
+  end;
+  {$endif}
+  var rootFrame: Frame := Frame(Window.Current.Content);
+  if rootFrame = nil then begin
+    rootFrame := new Frame();
+    rootFrame.NavigationFailed += OnNavigationFailed;
+    if e.PreviousExecutionState = ApplicationExecutionState.Terminated then begin
+    end;
+    Window.Current.Content := rootFrame;
+  end;
+  if rootFrame.Content = nil then begin
+    rootFrame.Navigate(typeOf(MainPage), e.Arguments);
+  end;
+  Window.Current.Activate();
+end;
+```
