@@ -32,6 +32,10 @@ These are the types of references:
 * **UWP extensions**: The UWP extensions are libraries/packages that have specific extensions for the UWP, like the _Mobile Extensions for the UWP_.
 
 ## Properties
-This folder contains the _AssemblyInfo.(x)_ and _Default.rd.xml_ files.
+This folder contains _AssemblyInfo.(x)_ and _Default.rd.xml_ files.
 
-* **AssemblyInfo.(_x_)**: 
+* **AssemblyInfo.(_x_)**: This file has the basic assembly information of the UWP project, automatically written in the chosen programming language    
+
+```swift
+Import
+```
