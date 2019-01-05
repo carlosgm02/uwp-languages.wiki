@@ -205,8 +205,8 @@ If App.html had targeted a progressive web app, the file would have been like th
         </style>
     </head>
     <body>
-        <iframe onload="contentLoaded(event)" style="height: 100%; width: 100%;"></iframe>
-
+        <iframe onload="contentLoaded(event)" style="height: 100%; width: 100%;">
+        </iframe>
     </body>
 </html>
 ```
@@ -216,7 +216,7 @@ This code file specifies the redirection and loading of the MainPage by the use 
 
 It is coded in the selected programming language for the web UWP application project, so if TypeScript programming language is selected for the project, it will be called _App.html.ts_.
 
-The file begins with the declared variables. To change the location of the local or online page, the link in _var MainPage_ needs to be replaced by the location or the URL.
+The file begins with the declared variables. To change the location of the local or online page, the MainPage declaration in the "_var MainPage_" needs to be replaced by the new location or URL declaration.
 
 ```ts
 (function () {
@@ -228,7 +228,7 @@ The file begins with the declared variables. To change the location of the local
     var activation = Windows.ApplicationModel.Activation;
 ```
 
-Then goes the _isConnected_ utility (that checks internet connection in the web app) and the redirect to the MainPage (or an online website thanks to _window.location.href_). Note that _"/MainPage.html"_ can be replaced by _MainPage_ to modify automatically the location or the URL from the _var MainPage_ declaration.
+Then goes the _isConnected_ utility (that checks internet connection in the web app) and the redirect to the MainPage (or an online website) thanks to _window.location.href_. Its content can be replaced by '_MainPage_' to modify automatically the location or the URL from the _var MainPage_ declaration.
 
 ```ts
     utilities.isConnected = function () {
