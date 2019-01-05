@@ -8,7 +8,7 @@ These files and folders are inside a Web UWP app project:
 * **References**: This project folder includes dlls that are added to the project from local or internet sources, Nuget packages, app dependencies and UWP extensions.
 * **Components**: This folder has the main controls used in the MainPage written into javascript files.
 * **Assets**: This folder has all the assets (media) of the app. By default, the manifest file references to this folder for the tile icons, app list icons, splash screen image and the app icon.
-* **App.html**: This file represents the application and it's the one that defines how _Refresh_ (or _iframe_) and _Navigator_ will work.
+* **App.html**: This file represents the application and it's the one that defines how _Refresh_ (or _iframe_) and _Navigator_ will work for loading MainPage.
 * **App.html.(_x_)**: This code file specifies the redirection and loading of the MainPage (or an online website) by the use of _Refresh_ (or _iframe_) and _Navigator_.
 * **MainPage.html**: This HTML file has the UI of the first (or the only one) page of the web application. The code that the controls will run when used or clicked is specified in the MainPage.html.(file extension of the programming language, e.g. .ts from TypeScript) code file.
 * **MainPage.html.(_x_)**: This code file has all the instructions for the app HTML controls and _ErrorHandling_ component.
