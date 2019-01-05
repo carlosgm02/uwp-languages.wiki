@@ -211,8 +211,10 @@ It is coded in the selected programming language for the UWP application project
         )
     });
 
+    var tests = "/bin/tests/tests.html";
+
 utilities.isConnected = function () {
-    var connectivity=Windows.Networking.Connectivity;
+    var connectivity = Windows.Networking.Connectivity;
     var profile = connectivity.NetworkInformation.getInternetConnectionProfile();
     if (profile) {
         return (profile.getNetworkConnectivityLevel() != connectivity.NetworkConnectivityLevel.internetAccess);
@@ -221,8 +223,6 @@ utilities.isConnected = function () {
         return false;
     }
 }
-
-var tests = "/bin/tests/tests.html";
 
         window.reset = function () {
             document.querySelector("iframe").src = tests;
