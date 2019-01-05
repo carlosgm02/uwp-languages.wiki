@@ -23,72 +23,10 @@ These files and folders are inside a Web UWP app project:
 
 ## References
 
-## App.html
-This file represents the application and it's the one that defines how _Refresh_ (or _iframe_) and _Navigator_ will work for loading MainPage.
+## Navigator.(_x_)
+This file 
 
-When the project is targeting a progressive web app, it is recommended to use the _iframe_, but _Refresh_ can be used too.
-
-```html
-<!DOCTYPE HTML>
-<html lang="en-US">
-    <head>
-        <meta charset="UTF-8">
-        <title>Application</title>
-        <meta http-equiv="refresh" content="0; url=/MainPage.html">
-        <script src="/App.html.ts">
-        </script>
-    </head>
-    <body>
-
-    </body>
-</html>
-```
-
-If App.html had targeted a progressive web app, the file would have been like this. Note that the '_style_' markup content is the same as the _App.html.css_ file in the JavaScript and TypeScript samples.
-
-```html
-<!DOCTYPE HTML>
-<html lang="en-US">
-    <head>
-        <meta charset="UTF-8">
-        <title>Application</title>
-        <script src="/App.html.ts">
-        </script>
-        <style>
-      html, body, iframe {
-          height: 100%;
-          width: 100%;
-          margin: 0px;
-          border: 0px;
-          padding: 0px;
-          overflow: hidden;
-      }
-
-      body {
-          display: -ms-grid;
-          -ms-grid-rows: auto 1fr;
-          -ms-grid-columns: 1fr;
-      }
-
-          body > iframe {
-              -ms-grid-row: 1;
-              -ms-grid-column-align: center;
-          }
-        </style>
-    </head>
-    <body>
-        <iframe onload="contentLoaded(event)" style="height: 100%; width: 100%;"></iframe>
-
-    </body>
-</html>
-```
-
-## App.html.(_x_)
-This code file specifies the redirection and loading of the MainPage by the use of _Refresh_ and _Navigator_. When the app targets progressive web app, _iframe_ is recommended for loading the content of the online website.
-
-It is coded in the selected programming language for the UWP application project, so if TypeScript programming language is selected for the project, it will be called _App.html.ts_.
-
-```ts
+```js
 (function () {
     "use strict";
 
@@ -210,22 +148,94 @@ It is coded in the selected programming language for the UWP application project
             }
         )
     });
+```
 
-    var tests = "/bin/tests/tests.html";
+## App.html
+This file represents the application and it's the one that defines how _Refresh_ (or _iframe_) and _Navigator_ will work for loading MainPage.
 
-utilities.isConnected = function () {
-    var connectivity = Windows.Networking.Connectivity;
-    var profile = connectivity.NetworkInformation.getInternetConnectionProfile();
-    if (profile) {
-        return (profile.getNetworkConnectivityLevel() != connectivity.NetworkConnectivityLevel.internetAccess);
-    }
-    else {
-        return false;
-    }
-}
+When the project is targeting a progressive web app, it is recommended to use the _iframe_, but _Refresh_ can be used too.
+
+```html
+<!DOCTYPE HTML>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <title>Application</title>
+        <meta http-equiv="refresh" content="0; url=/MainPage.html">
+        <script src="/App.html.ts">
+        </script>
+    </head>
+    <body>
+
+    </body>
+</html>
+```
+
+If App.html had targeted a progressive web app, the file would have been like this. Note that the '_style_' markup content is the same as the _App.html.css_ file in the JavaScript and TypeScript samples.
+
+```html
+<!DOCTYPE HTML>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <title>Application</title>
+        <script src="/App.html.ts">
+        </script>
+        <style>
+      html, body, iframe {
+          height: 100%;
+          width: 100%;
+          margin: 0px;
+          border: 0px;
+          padding: 0px;
+          overflow: hidden;
+      }
+
+      body {
+          display: -ms-grid;
+          -ms-grid-rows: auto 1fr;
+          -ms-grid-columns: 1fr;
+      }
+
+          body > iframe {
+              -ms-grid-row: 1;
+              -ms-grid-column-align: center;
+          }
+        </style>
+    </head>
+    <body>
+        <iframe onload="contentLoaded(event)" style="height: 100%; width: 100%;"></iframe>
+
+    </body>
+</html>
+```
+
+## App.html.(_x_)
+This code file specifies the redirection and loading of the MainPage by the use of _Refresh_ and _Navigator_. When the app targets progressive web app, _iframe_ is recommended for loading the content of the online website.
+
+It is coded in the selected programming language for the UWP application project, so if TypeScript programming language is selected for the project, it will be called _App.html.ts_.
+
+```ts
+(function () {
+    "use strict";
+
+    var MainPage = "/MainPage.html";
+
+    utilities.isConnected = function () {
+         var connectivity = Windows.Networking.Connectivity;
+         var profile = connectivity.NetworkInformation.getInternetConnectionProfile();
+         if (profile) {
+              return (profile.getNetworkConnectivityLevel() != connectivity.NetworkConnectivityLevel.internetAccess);
+         }
+         else {
+             return false;
+         }
+    }
+
+    window.location.href = "/MainPage.html"
 
         window.reset = function () {
-            document.querySelector("iframe").src = tests;
+            document.querySelector("iframe").src = MainPage;
         };
 
         window.contentLoaded = function () {
