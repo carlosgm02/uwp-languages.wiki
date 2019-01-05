@@ -10,7 +10,7 @@ These files and folders are inside a Web UWP app project:
 * **Assets**: This folder has all the assets (media) of the app. By default, the manifest file references to this folder for the tile icons, app list icons, splash screen image and the app icon.
 * **App.html**: This file sets special window markup code from the App.html.(x) file and declares the app default theme (light or dark) in the markup).
 * **App.html.(_x_)**: Has the window and running properties, with the _Navigation_ and _Refresh_ components. 
-* **MainPage.html**: This HTML file is the one that has the main visual design of the contents of the UWP application, everything in HTML controls. The code that the controls will run when used or clicked is specified in the MainPage.html.(file extension of the programming language, for example .ts from TypeScript).
+* **MainPage.html**: This HTML file is the one that has the main visual design of the contents of the UWP application, everything in HTML controls. The code that the controls will run when used or clicked is specified in the MainPage.html.(file extension of the programming language, e.g. .ts from TypeScript).
 * **MainPage.html.(_x_)**: This code file has all the instructions of the app HTML controls and _ErrorHandling_ component.
 * **Package.appxmanifest**: Is the app manifest project file, which states the assets, app orientation, package name, app name, capabilities, app certificate, app version, and available tile images.
 * **msapp-error.html**: This file is the one that replaces the online content if the web app has content from an internet source and it can't be loaded (for example when there's no internet connection).
