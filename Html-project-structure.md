@@ -44,4 +44,43 @@ When the project is targeting a progressive web app, it is recommended to use th
 </html>
 ```
 
+If App.html had targeted a progressive web app, the file would have been like this. Note that the _style_ markup content is the same as the _App.html.css_ file in the JavaScript and TypeScript samples.
+
+```html
+<!DOCTYPE HTML>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <title>Application</title>
+        <script src="/App.html.ts">
+        </script>
+        <style>
+      html, body, iframe {
+          height: 100%;
+          width: 100%;
+          margin: 0px;
+          border: 0px;
+          padding: 0px;
+          overflow: hidden;
+      }
+
+      body {
+          display: -ms-grid;
+          -ms-grid-rows: auto 1fr;
+          -ms-grid-columns: 1fr;
+      }
+
+          body > iframe {
+              -ms-grid-row: 1;
+.             -ms-grid-column-align: center;
+          }
+        </style>
+    </head>
+    <body>
+        <iframe onload="contentLoaded(event)" style="height: 100%; width: 100%;"></iframe>
+
+    </body>
+</html>
+```
+
 ## App.html.(_x_)
