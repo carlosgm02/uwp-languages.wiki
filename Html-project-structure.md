@@ -148,6 +148,7 @@ This file
             }
         )
     });
+})();
 ```
 
 ## App.html
@@ -171,7 +172,7 @@ When the project is targeting a progressive web app, it is recommended to use th
 </html>
 ```
 
-If App.html had targeted a progressive web app, the file would have been like this. Note that the '_style_' markup content is the same as the _App.html.css_ file in the JavaScript and TypeScript samples.
+If App.html had targeted a progressive web app, the file would have been like this. Note that the '_style_' markup content is the equivalent to the _App.html.css_ file in the JavaScript and TypeScript samples.
 
 ```html
 <!DOCTYPE HTML>
@@ -213,7 +214,9 @@ If App.html had targeted a progressive web app, the file would have been like th
 ## App.html.(_x_)
 This code file specifies the redirection and loading of the MainPage by the use of _Refresh_ and _Navigator_. When the app targets progressive web app, _iframe_ is recommended for loading the content of the online website.
 
-It is coded in the selected programming language for the UWP application project, so if TypeScript programming language is selected for the project, it will be called _App.html.ts_.
+It is coded in the selected programming language for the web UWP application project, so if TypeScript programming language is selected for the project, it will be called _App.html.ts_.
+
+The file begins with the declared variables.
 
 ```ts
 (function () {
@@ -223,7 +226,11 @@ It is coded in the selected programming language for the UWP application project
     var MainPage = "/MainPage.html";
     var app = WinJS.Application;
     var activation = Windows.ApplicationModel.Activation;
+```
 
+Then goes the _isConnected_ utility (that checks internet connection in the web app) and the redirect to the MainPage (or an online website thanks to _window.location.href_).
+
+```ts
     utilities.isConnected = function () {
          var connectivity = Windows.Networking.Connectivity;
          var profile = connectivity.NetworkInformation.getInternetConnectionProfile();
@@ -236,7 +243,14 @@ It is coded in the selected programming language for the UWP application project
     }
 
     window.location.href = "/MainPage.html"
+})();
+```
 
+MainPage (or an online website) can also be loaded inside the _iframe_. To use this instead of the _Refresh_, the _window.location.href_ and its content needs to be replaced by the next TypeScript code.
+
+To change the location of the local or online page, the link in _var MainPage_ (at the beginning of the file) needs to be replaced by the URL or location.
+
+```ts
         window.reset = function () {
             document.querySelector("iframe").src = MainPage;
         };
@@ -270,5 +284,4 @@ It is coded in the selected programming language for the UWP application project
             var frame = document.querySelector("iframe");
             frame.src = MainPage;
         });
-})();
 ```
