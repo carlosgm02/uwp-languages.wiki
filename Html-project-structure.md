@@ -44,7 +44,7 @@ When the project is targeting a progressive web app, it is recommended to use th
 </html>
 ```
 
-If App.html had targeted a progressive web app, the file would have been like this. Note that the _style_ markup content is the same as the _App.html.css_ file in the JavaScript and TypeScript samples.
+If App.html had targeted a progressive web app, the file would have been like this. Note that the '_style_' markup content is the same as the _App.html.css_ file in the JavaScript and TypeScript samples.
 
 ```html
 <!DOCTYPE HTML>
@@ -72,7 +72,7 @@ If App.html had targeted a progressive web app, the file would have been like th
 
           body > iframe {
               -ms-grid-row: 1;
-.             -ms-grid-column-align: center;
+              -ms-grid-column-align: center;
           }
         </style>
     </head>
@@ -84,3 +84,6 @@ If App.html had targeted a progressive web app, the file would have been like th
 ```
 
 ## App.html.(_x_)
+This code file specifies the redirection and loading of the MainPage by the use of _Refresh_ and _Navigator_. When the app targets progressive web app, _iframe_ is recommended for loading the content of the online website.
+
+It is coded in the selected programming language for the UWP application project, so if TypeScript programming language is selected for the project, it will be called App.html.ts.
