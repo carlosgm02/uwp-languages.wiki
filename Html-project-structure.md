@@ -219,7 +219,10 @@ It is coded in the selected programming language for the UWP application project
 (function () {
     "use strict";
 
+    var nav = WinJS.Navigation;
     var MainPage = "/MainPage.html";
+    var app = WinJS.Application;
+    var activation = Windows.ApplicationModel.Activation;
 
     utilities.isConnected = function () {
          var connectivity = Windows.Networking.Connectivity;
@@ -240,7 +243,7 @@ It is coded in the selected programming language for the UWP application project
 
         window.contentLoaded = function () {
             var frame = document.querySelector("iframe");
-            if (frame.src.indexOf(tests) !== -1) {
+            if (frame.src.indexOf(MainPage) !== -1) {
                 Array.prototype.forEach.call(frame.contentDocument.querySelectorAll("a[target]"), function (a) {
                     a.target = "";
                 });
@@ -259,13 +262,13 @@ It is coded in the selected programming language for the UWP application project
                 errorName = 'Exception';
             }
             var optionsObject = { errName: errorName, errMsg: errorMessage };
-            nav.navigate("/pages/error/error.html", optionsObject);
+            nav.navigate("/msapp-error.html", optionsObject);
             return true;
         };
 
         document.addEventListener("DOMContentLoaded", function () {
             var frame = document.querySelector("iframe");
-            frame.src = tests;
+            frame.src = MainPage;
         });
 })();
 ```
