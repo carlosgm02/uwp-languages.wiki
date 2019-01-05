@@ -24,5 +24,24 @@ These files and folders are inside a Web UWP app project:
 ## References
 
 ## App.html
+This file represents the application and it's the one that defines how _Refresh_ (or _iframe_) and _Navigator_ will work for loading MainPage.
+
+When the project is targeting a progressive web app, it is recommended to use the _iframe_, but _Refresh_ can be used too.
+
+```html
+<!DOCTYPE HTML>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <title>Application</title>
+        <meta http-equiv="refresh" content="0; url=/MainPage.html">
+        <script src="/App.html.ts">
+        </script>
+    </head>
+    <body>
+
+    </body>
+</html>
+```
 
 ## App.html.(_x_)
