@@ -228,7 +228,7 @@ The file begins with the declared variables. To change the location of the local
     var activation = Windows.ApplicationModel.Activation;
 ```
 
-Then goes the _isConnected_ utility (that checks internet connection in the web app) and the redirect to the MainPage (or an online website) thanks to _window.location.href_. Its content can be replaced by '_MainPage_' to modify automatically the location or the URL from the _var MainPage_ declaration.
+Then goes the _isConnected_ utility (that checks internet connection in the web app) and the redirect to the MainPage (or an online website) thanks to _window.location.href_. Its content can be replaced by '_MainPage_' to modify the location or the URL directly from the '_var MainPage_' declaration.
 
 ```ts
     utilities.isConnected = function () {
