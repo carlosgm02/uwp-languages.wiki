@@ -167,7 +167,7 @@ It is coded in the selected programming language for the UWP application project
                     if (args.detail.location.indexOf("nointernet") == -1 && !utilities.isConnected()) {
                     nav.navigate("/msapp-error.html");
                     return;
-    }
+                },
                     this.pageElement.style.visibility = "";
                     WinJS.UI.Animation.enterPage(this._getAnimationElements()).done();
                 },
@@ -210,9 +210,8 @@ It is coded in the selected programming language for the UWP application project
             }
         )
     });
-})();
 
-utilities.isConnected=function() {
+utilities.isConnected = function () {
     var connectivity=Windows.Networking.Connectivity;
     var profile = connectivity.NetworkInformation.getInternetConnectionProfile();
     if (profile) {
@@ -246,4 +245,5 @@ var tests = "/bin/tests/tests.html";
             var frame = document.querySelector("iframe");
             frame.src = tests;
         });
+})();
 ```
