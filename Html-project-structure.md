@@ -238,7 +238,19 @@ var tests = "/bin/tests/tests.html";
         };
 
         window.onerror = function () {
-            return true;
+            var errorMessage = '';
+            var errorName = '';
+            if (customEventObject.detail.error) {
+                errorMessage = customEventObject.detail.error.message;
+                errorName = customEventObject.detail.error.name;
+            }
+            else {
+                errorMessage = customEventObject.detail.exception.message;
+                errorName = 'Exception';
+            }
+            var optionsObject = { errName: errorName, errMsg: errorMessage };
+            nav.navigate("/pages/error/error.html", optionsObject);
+            return true;
         };
 
         document.addEventListener("DOMContentLoaded", function () {
