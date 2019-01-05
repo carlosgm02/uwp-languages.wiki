@@ -216,7 +216,7 @@ This code file specifies the redirection and loading of the MainPage by the use 
 
 It is coded in the selected programming language for the web UWP application project, so if TypeScript programming language is selected for the project, it will be called _App.html.ts_.
 
-The file begins with the declared variables.
+The file begins with the declared variables. To change the location of the local or online page, the link in _var MainPage_ needs to be replaced by the location or the URL.
 
 ```ts
 (function () {
@@ -228,7 +228,7 @@ The file begins with the declared variables.
     var activation = Windows.ApplicationModel.Activation;
 ```
 
-Then goes the _isConnected_ utility (that checks internet connection in the web app) and the redirect to the MainPage (or an online website thanks to _window.location.href_).
+Then goes the _isConnected_ utility (that checks internet connection in the web app) and the redirect to the MainPage (or an online website thanks to _window.location.href_). Note that _"/MainPage.html"_ can be replaced by _MainPage_ to modify automatically the location or the URL from the _var MainPage_ declaration.
 
 ```ts
     utilities.isConnected = function () {
@@ -246,9 +246,7 @@ Then goes the _isConnected_ utility (that checks internet connection in the web 
 })();
 ```
 
-MainPage (or an online website) can also be loaded inside the _iframe_. To use this instead of the _Refresh_, the _window.location.href_ and its content needs to be replaced by the next TypeScript code.
-
-To change the location of the local or online page, the link in _var MainPage_ (at the beginning of the file) needs to be replaced by the URL or location.
+MainPage (or an online website) can also be loaded inside the _iframe_. To use this instead of the _Refresh_, the _window.location.href_ and its content need to be replaced by the next TypeScript code.
 
 ```ts
         window.reset = function () {
@@ -285,3 +283,5 @@ To change the location of the local or online page, the link in _var MainPage_ (
             frame.src = MainPage;
         });
 ```
+
+## MainPage.html
