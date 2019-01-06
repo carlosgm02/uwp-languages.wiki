@@ -11,7 +11,7 @@ These files and folders are inside a Web UWP app project:
 * **App.html**: This file represents the application and it's the one that defines how _Refresh_ (or _iframe_) and _Navigator_ will work for loading MainPage.
 * **App.html.(_x_)**: This code file specifies the redirection and loading of the MainPage (or an online website) by the use of _Refresh_ (or _iframe_) and _Navigator_.
 * **MainPage.html**: This HTML file has the UI of the first (or the only one) page of the web application. The code that the controls will run when used or clicked is specified in the MainPage.html.(file extension of the programming language, e.g. .ts from TypeScript) code file.
-* **MainPage.html.(_x_)**: This code file has all the instructions for the app HTML controls and _ErrorHandling_ component.
+* **MainPage.html.(_x_)**: This code file has all the instructions for the app HTML controls, components, app logic and event handlers.
 * **Package.appxmanifest**: Is the app manifest project file, which states the assets, app orientation, package name, app name, capabilities, app certificate, app version, and available tile images.
 * **msapp-error.html**: This file is the one that replaces the online content if the web app has content from an internet source and it can't be loaded (for example when there's no internet connection).
 * **WWAHost.exe**: This file is the one which executes the JavaScript and TypeScript code as the Web app host.
@@ -285,3 +285,50 @@ MainPage (or an online website) can also be loaded inside the _iframe_. To use t
 ```
 
 ## MainPage.html
+This HTML file has the UI of the first (or the only one) page of the web application. If the _iframe_ (or even _Refresh_) was placed in the MainPage, the page would need to reference an '_script_' markup to _App.html.(x)_.
+
+The file begins with the first head properties and script references.
+
+```html
+<!DOCTYPE HTML>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <title>MainPage</title>
+        <script src="/MainPage.html.js">
+        </script>
+<script src="/Components/Navigator.js">
+```
+
+The next part is the style, which is the equivalent of the _MainPage.html.css_ file in the JavaScript and TypeScript samples, and the body markup, which is where the controls and components are defined in the page.
+
+```html
+        <style>
+      html, body {
+          height: 100%;
+          width: 100%;
+          margin: 0px;
+          border: 0px;
+          padding: 0px;
+          overflow: hidden;
+      }
+
+      body {
+          display: -ms-grid;
+          -ms-grid-rows: auto 1fr;
+          -ms-grid-columns: 1fr;
+      }  
+        </style>
+    </head>
+    <body>
+        
+    </body>
+</html>
+```
+
+## MainPage.html.(_x_)
+This code file has all the instructions for the app HTML controls, components, app logic and event handlers.
+
+It is coded in the selected programming language for the web UWP application project, so if JavaScript programming language is selected for the project, it will be called _MainPage.html.js_.
+
+The file begins with the declared variables.
