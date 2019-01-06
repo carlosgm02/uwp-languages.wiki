@@ -216,24 +216,24 @@ This code file specifies the redirection and loading of the MainPage by the use 
 
 It is coded in the selected programming language for the web UWP application project, so if TypeScript programming language is selected for the project, it will be called _App.html.ts_.
 
-The file begins with the declared variables. To change the location of the local or online page, the MainPage declaration in the "_var MainPage_" needs to be replaced by the new location or URL declaration.
+The file begins with the declared variables. To change the location of the local or online page, the MainPage declaration in the "_const MainPage_" needs to be replaced by the new location or URL declaration.
 
 ```ts
 (function () {
     "use strict";
 
-    var nav = WinJS.Navigation;
-    var MainPage = "/MainPage.html";
-    var app = WinJS.Application;
-    var activation = Windows.ApplicationModel.Activation;
-```
+    let app = WinJS.Application;
+    let activation = Windows.ApplicationModel.Activation;
+    const nav = WinJS.Navigation;
+    const MainPage = "/MainPage.html";
+ ```
 
-Then goes the _isConnected_ utility (that checks internet connection in the web app) and the redirect to the MainPage (or an online website) thanks to _window.location.href_. Its content can be replaced by '_MainPage_' to modify the location or the URL directly from the '_var MainPage_' declaration.
+Then goes the _isConnected_ utility (that checks internet connection in the web app) and the redirect to the MainPage (or an online website) thanks to _window.location.href_. Its content can be replaced by '_MainPage_' to modify the location or the URL directly from the '_const MainPage_' declaration.
 
 ```ts
     utilities.isConnected = function () {
-         var connectivity = Windows.Networking.Connectivity;
-         var profile = connectivity.NetworkInformation.getInternetConnectionProfile();
+         let connectivity = Windows.Networking.Connectivity;
+         let profile = connectivity.NetworkInformation.getInternetConnectionProfile();
          if (profile) {
               return (profile.getNetworkConnectivityLevel() != connectivity.NetworkConnectivityLevel.internetAccess);
          }
@@ -254,7 +254,7 @@ MainPage (or an online website) can also be loaded inside the _iframe_. To use t
         };
 
         window.contentLoaded = function () {
-            var frame = document.querySelector("iframe");
+            let frame = document.querySelector("iframe");
             if (frame.src.indexOf(MainPage) !== -1) {
                 Array.prototype.forEach.call(frame.contentDocument.querySelectorAll("a[target]"), function (a) {
                     a.target = "";
@@ -263,8 +263,8 @@ MainPage (or an online website) can also be loaded inside the _iframe_. To use t
         };
 
         window.onerror = function () {
-            var errorMessage = '';
-            var errorName = '';
+            let errorMessage = '';
+            let errorName = '';
             if (customEventObject.detail.error) {
                 errorMessage = customEventObject.detail.error.message;
                 errorName = customEventObject.detail.error.name;
@@ -273,13 +273,13 @@ MainPage (or an online website) can also be loaded inside the _iframe_. To use t
                 errorMessage = customEventObject.detail.exception.message;
                 errorName = 'Exception';
             }
-            var optionsObject = { errName: errorName, errMsg: errorMessage };
+            let optionsObject = { errName: errorName, errMsg: errorMessage };
             nav.navigate("/msapp-error.html", optionsObject);
             return true;
         };
 
         document.addEventListener("DOMContentLoaded", function () {
-            var frame = document.querySelector("iframe");
+            let frame = document.querySelector("iframe");
             frame.src = MainPage;
         });
 ```
