@@ -333,3 +333,14 @@ This code file has all the instructions for the app HTML controls, components, a
 It is coded in the selected programming language for the web UWP application project, so if JavaScript programming language is selected for the project, it will be called _MainPage.html.js_.
 
 The file begins with the declared variables.
+
+```js
+
+var app = WinJS.Application;
+var nav = WinJS.Navigation;
+var activation = Windows.ApplicationModel.Activation;
+
+(function () {
+    "use strict";
+```
+    
