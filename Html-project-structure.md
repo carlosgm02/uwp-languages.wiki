@@ -297,10 +297,11 @@ The file begins with the first head properties and script references.
         <title>MainPage</title>
         <script src="/MainPage.html.js">
         </script>
-<script src="/Components/Navigator.js">
+        <script src="/Components/Navigator.js">
+        </script>
 ```
 
-The next part is the style, which is the equivalent of the _MainPage.html.css_ file in the JavaScript and TypeScript samples, and the body markup, which is where the controls and components are defined in the page.
+The next part is the '_style_', which is the equivalent of the _MainPage.html.css_ file in the JavaScript and TypeScript samples, and the body markup, where the controls and components are defined in the page.
 
 ```html
         <style>
