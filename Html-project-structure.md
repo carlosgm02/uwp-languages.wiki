@@ -338,6 +338,8 @@ The file begins with the declared variables.
 
 var app = WinJS.Application;
 var nav = WinJS.Navigation;
+var sched = WinJS.Utilities.Scheduler;
+var ui = WinJS.UI;
 var activation = Windows.ApplicationModel.Activation;
 
 (function () {
