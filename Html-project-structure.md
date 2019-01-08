@@ -224,11 +224,33 @@ The file begins with the declared variables. To change the location of the local
 
     let app = WinJS.Application;
     let activation = Windows.ApplicationModel.Activation;
+    let sched = WinJS.Utilities.Scheduler;
+    const ui = WinJS.UI;
     const nav = WinJS.Navigation;
     const MainPage = "/MainPage.html";
  ```
 
-Then goes the _isConnected_ utility (that checks internet connection in the web app) and the redirect to the MainPage (or an online website) thanks to _window.location.href_. Its content can be replaced by '_MainPage_' to modify the location or the URL directly from the '_const MainPage_' declaration.
+Then there's the _addEventListener_ (that checks if the app is running), with the ui animation settings that make the app run smooth and fast.
+
+```ts
+    app.addEventListener("activated", function (args) {
+        if (args.detail.kind === activation.ActivationKind.launch) {
+
+            ui.disableAnimations();
+            var p = ui.processAll().then(function () {
+                return nav.navigate(nav.location || Application.navigator.home, nav.state);
+            }).then(function () {
+                return sched.requestDrain(sched.Priority.aboveNormal + 1);
+            }).then(function () {
+                ui.enableAnimations();
+            });
+
+            args.setPromise(p);
+        }
+    });
+```
+
+And then goes the _isConnected_ utility (that checks internet connection in the web app), and the redirect to the MainPage (or an online website) thanks to _window.location.href_. Its content can be replaced by '_MainPage_' to modify the location or the URL directly from the '_const MainPage_' declaration.
 
 ```ts
     utilities.isConnected = function () {
@@ -243,6 +265,8 @@ Then goes the _isConnected_ utility (that checks internet connection in the web 
     }
 
     window.location.href = "/MainPage.html"
+
+    app.start();
 })();
 ```
 
@@ -335,7 +359,6 @@ It is coded in the selected programming language for the web UWP application pro
 The file begins with the declared variables.
 
 ```js
-
 var app = WinJS.Application;
 var nav = WinJS.Navigation;
 var sched = WinJS.Utilities.Scheduler;
@@ -346,7 +369,7 @@ var activation = Windows.ApplicationModel.Activation;
     "use strict";
 ```
 
-Then goes the 
+Then goes the _addEventListener_ (that checks if the app is running) and the back button settings for the web app.
 
 ```js
     app.addEventListener("activated", function (args) {
@@ -371,3 +394,19 @@ Then goes the
             nav.history = app.sessionState.history || {};
             nav.history.current.initialPlaceholder = true;
 
+
+            args.setPromise(p);
+        }
+    });
+```
+
+And finally the _oncheckpoin_, which checks the app history is working.
+
+```js
+    app.oncheckpoint = function (args) {
+        app.sessionState.history = nav.history;
+    };
+})();
+```
+
+## Package.appxmanifest
