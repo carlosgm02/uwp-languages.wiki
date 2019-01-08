@@ -230,7 +230,7 @@ The file begins with the declared variables. To change the location of the local
     const MainPage = "/MainPage.html";
  ```
 
-Then there's the _addEventListener_ (that checks if the app is running), with the ui animation settings that make the app run smooth and fast.
+Then there's the _addEventListener_ (that checks if the app is running), with the ui animation settings that make the web app run smooth and faster.
 
 ```ts
     app.addEventListener("activated", function (args) {
@@ -400,12 +400,14 @@ Then goes the _addEventListener_ (that checks if the app is running) and the bac
     });
 ```
 
-And finally the _oncheckpoin_, which checks the app history is working.
+And finally the _oncheckpoint_, which checks the app history is working.
 
 ```js
     app.oncheckpoint = function (args) {
         app.sessionState.history = nav.history;
     };
+
+   app.start();
 })();
 ```
 
