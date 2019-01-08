@@ -345,4 +345,29 @@ var activation = Windows.ApplicationModel.Activation;
 (function () {
     "use strict";
 ```
-    
+
+Then goes the 
+
+```js
+    app.addEventListener("activated", function (args) {
+        if (args.detail.kind === activation.ActivationKind.launch) {
+            if (args.detail.previousExecutionState !== activation.ApplicationExecutionState.terminated) {
+                
+                var currentview = Windows.UI.Core.SystemNavigationManager.getForCurrentView();
+                currentview.appViewBackButtonVisibility = Windows.UI.Core.AppViewBackButtonVisibility.visible;
+                currentview.onbackrequested = onBackRequested;
+                function onBackRequested(eventArgs) {
+                    if (WinJS.Navigation.canGoBack) {
+                        WinJS.Navigation.back(1).done(function (successInformation) {
+                            
+                        }, function (error) {
+                                                        });
+                    }
+                }
+            } else 
+                
+            }
+
+            nav.history = app.sessionState.history || {};
+            nav.history.current.initialPlaceholder = true;
+
