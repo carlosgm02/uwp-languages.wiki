@@ -412,15 +412,3 @@ And finally the _oncheckpoint_, which checks the app history is working.
 ```
 
 ## Package.appxmanifest
-
-```js
-const me = "kalegm.js";
-function foo(){
-Kalegm02 = me;
-    if(true) {
-        console.log(me); 
-        // {me = kalegm.js}
-    }
-}
-foo();
-```
