@@ -23,7 +23,7 @@ Universal Windows Platform is an open source API created by Microsoft. This plat
 
 - **Swift**: Developed around year 2014 by Apple Inc., _Swift_ is a compiled programming language, Multi-paradigm: protocol-oriented, object-oriented, functional, imperative, and block structured. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements integration.
 
-- **Python**: Developed around year 1991 by Guido van Rossum, _Python_ is an interpreted, high-level, general-purpose programming language. It is supported in Visual Studio with IoT UWP compiling and targeting and complete UWP compiling and targeting support thanks to CPython or IronPython integration.
+- **Python**: Developed around year 1991 by Guido van Rossum, _Python_ is an interpreted, high-level, general-purpose programming language. It is supported in Visual Studio with IoT UWP compiling and targeting thanks to CPython UWP integration.
 
 - **Oxygene**: Developed around year 2005 by RemObjects Software, _Oxygene_ is an object-oriented programming language and provides language-level support for some features of parallel programming. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements integration.
 
