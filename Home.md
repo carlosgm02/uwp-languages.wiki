@@ -1,4 +1,4 @@
-Welcome to the **Universal Windows Platform Samples** wiki!
+Welcome to the **Universal Windows Platform Languages** wiki!
 Here you will find a beginner guide for creating apps using the existing samples/templates in the twelve programming languages that can compile code to the Universal Windows Platform.
 
 ## What is the UWP?
