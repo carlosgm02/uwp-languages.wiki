@@ -1,5 +1,5 @@
 Welcome to the **Universal Windows Platform Languages** wiki!
-Here you will find a beginner guide for creating apps using the existing samples/templates in the twelve programming languages that can compile code to the Universal Windows Platform.
+Here you will find a beginner guide for creating apps using the existing samples/templates in the ten programming languages that can compile code to the Universal Windows Platform.
 
 ## What is the UWP?
 Universal Windows Platform is an open source API created by Microsoft. This platform was first introduced in Windows 8 as the Windows default app platform with the name of _WinRT_ (later renamed to UWP). Its purpose is to allow developers to create apps that will potentially run on multiple Windows 10 types of devices (PC, Mobile, Xbox One, HoloLens, IoT, Hub) without the need to be re-written for each. UWP API replaces Win32 API as the default app platform.
@@ -15,8 +15,6 @@ Universal Windows Platform is an open source API created by Microsoft. This plat
 
 - **TS**: Developed around year 2012 by Microsoft, _TypeScript_ is an open-source programming language with multi-paradigm: scripting, object-oriented, structured, imperative, functional, and generic programming features. It is a strict syntactical superset of JavaScript, and adds optional static typing to the language. It is included in Visual Studio with native UWP compiling and targeting.
 
-- **F#**: Developed around year 2005 by Microsoft and The F# Software Foundation, _F Sharp_ is a strongly typed, multi-paradigm programming language that encompasses functional, imperative, and object-oriented programming methods. It is supported by Xamarin and therefore it has native UWP compiling and targeting.
-
 - **Obj-C**: Designed around year 1984 by Tom Love and Brad Cox, _Objective-C_ is a general-purpose, object-oriented programming language that adds Smalltalk-style messaging to the C programming language. It is supported in Visual Studio with UWP compiling and targeting thanks to the Windows Bridge for iOS.
 
 - **Java**: Developed around year 1995 by Sun Microsystems (now owned by Oracle Corporation) and designed by James Gosling, _Java_ is a general-purpose computer-programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is supported in Visual Studio with UWP compiling and targeting thanks to Codename One integration.
@@ -27,12 +25,10 @@ Universal Windows Platform is an open source API created by Microsoft. This plat
 
 - **Oxygene**: Developed around year 2005 by RemObjects Software, _Oxygene_ is an object-oriented programming language and provides language-level support for some features of parallel programming. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements integration.
 
-- **Gold**: Still in development by RemObjects Software, _Gold_ is a Multi-paradigm: concurrent, functional, imperative, object-oriented programming language based on the Go programming language. It is supported in Visual Studio with UWP compiling and targeting thanks to RemObjects Elements integration.
-
 ## SDK Versions
 - **Windows 8**: WinRT was first spotted on Windows 8 build 7850. Then, it would evolve with builds 7927, 8102, 8250 and 8400. The final release, build 9200, adds the first public WinRT release. This version was only available on Windows.
 - **Windows 8.1**: WinRT 8.1 added new features, which were released publicly on build 9600. Since the platform was made available on Windows Phone too, it's the first true universal platform version. This version is available since Windows 8.1 and Windows Phone 8.1. 
-- **Windows 10**: UWP added loads of new APIs, features, windowing and UI, as well as compiling for x64 and ARM64 and support for more programming languages. It was first spotted on build 9926 and continued to evolve on builds 10080, 10240, 15063 and 16299, where the latest public build is 17763. This version is available on Windows 10 (PC, Mobile, IoT, Xbox One, HoloLens and Hub) and it's the current/latest one.
+- **Windows 10**: UWP added loads of new APIs, features, windowing and UI, as well as compiling for ARM64 and support for more programming languages. It was first spotted on build 9926 and continued to evolve on builds 10080, 10240, 15063 and 16299, where the latest public build is 17763. This version is available on Windows 10 (PC, Mobile, IoT, Xbox One, HoloLens and Hub) and it's the current/latest one.
 
 ## Requirements
 - For **WinRT** (W8+) app development: Visual Studio 2012, 2013 or 2015, OS: Windows 8/8.1/10.
