@@ -1,6 +1,6 @@
 The Universal Windows Platform has had different versions (from WinRT to UWP) and languages' different ways to develop, create apps, write code and compile to the platform. The essential IDE is Visual Studio, but there are exceptions for some languages, for example, Java.
 
-## Languages IDEs
+## Language Information
  Language | Supported IDE | Type | SDK Versions
  --------|--------|------------|--------------
  **C#** | Visual Studio (14+), Water  | Free, Included, Natural  | 10.0, 8.1, 8.0
