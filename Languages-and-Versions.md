@@ -3,13 +3,13 @@ The Universal Windows Platform has had different versions (from WinRT to UWP) an
 ## Languages IDEs
  Language | Supported IDE | Nspire CX | SDK Versions
  --------|--------|------------|--------------
- **C#** | Visual Studio, RemObjects Water  | [Texas Instruments] | 10.0, 8.1, 8.0
+ **C#** | Visual Studio, Water IDE  | [Texas Instruments] | 10.0, 8.1, 8.0
  **C++** | Visual Studio  |    _N/A_   | 10.0, 8.1, 8.0
  **VB** | Visual Studio  |    _N/A_   | 10.0, 8.1, 8.0
  **JS** | Visual Studio  |    _N/A_   | 10.0, 8.1, 8.0
  **TS** | Visual Studio  | [Texas Instruments] | 10.0, 8.1
- **Java** | Eclipse Java, NetBeans IDE  | [TI-Planet backup] | 10.0 (NEW!)
+ **Java** | Eclipse, NetBeans IDE  | [TI-Planet backup] | 10.0 (NEW!)
  **Python** | Visual Studio  | [TI-Planet backup]  | 10.0 (NEW!)
- **Swift** | Visual Studio, RemObjects Water  |    _N/A_   | 10.0, 8.1
+ **Swift** | Visual Studio, Water IDE  |    _N/A_   | 10.0, 8.1
  **Obj-C** | Visual Studio, Xcode  |    _N/A_   | 10.0, 8.1
- **Oxygene** | Visual Studio, RemObjects Water  |    _N/A_   | 10.0, 8.1
+ **Oxygene** | Visual Studio, Water IDE  |    _N/A_   | 10.0, 8.1
