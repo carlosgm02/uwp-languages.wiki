@@ -1,15 +1,15 @@
 The Universal Windows Platform has had different versions (from WinRT to UWP) and languages' different ways to develop, create apps, write code and compile to the platform. The essential IDE is Visual Studio, but there are exceptions for some languages, for example, Java.
 
 ## Languages IDEs
- Language | Supported IDE | Nspire CX | SDK Versions
+ Language | Supported IDE | Type | SDK Versions
  --------|--------|------------|--------------
- **C#** | Visual Studio (14+), Water  | [Texas Instruments] | 10.0, 8.1, 8.0
- **C++** | Visual Studio (14+)  |    _N/A_   | 10.0, 8.1, 8.0
- **VB** | Visual Studio (14+)  |    _N/A_   | 10.0, 8.1, 8.0
- **JS** | Visual Studio (14+)  |    _N/A_   | 10.0, 8.1, 8.0
- **TS** | Visual Studio (14+)  | [Texas Instruments] | 10.0, 8.1
- **Java** | Eclipse Java, NetBeans IDE  | [TI-Planet backup] | 10.0 (NEW!)
- **Python** | Visual Studio (14+)  | [TI-Planet backup]  | 10.0 (NEW!)
- **Swift** | Visual Studio (14+), Water  |    _N/A_   | 10.0, 8.1
- **Obj-C** | Visual Studio (14+), Xcode  |    _N/A_   | 10.0, 8.1
- **Oxygene** | Visual Studio (14+), Water  |    _N/A_   | 10.0, 8.1
+ **C#** | Visual Studio (14+), Water  | Free, Included, Natural  | 10.0, 8.1, 8.0
+ **C++** | Visual Studio (14+)  | Free, Included, Natural  | 10.0, 8.1, 8.0
+ **VB** | Visual Studio (14+)  | Free, Included, Natural  | 10.0, 8.1, 8.0
+ **JS** | Visual Studio (14+)  | Free, Included, Natural  | 10.0, 8.1, 8.0
+ **TS** | Visual Studio (14+)  | Free, Extension, Node  | 10.0, 8.1
+ **Java** | Eclipse Java, NetBeans IDE  | Free, Extension, CN1  | 10.0 (NEW!)
+ **Python** | Visual Studio (14+)  | Free, Extension, PyUWP  | 10.0 (NEW!)
+ **Swift** | Visual Studio (14+), Water  | Free, Downloadable, ROE  | 10.0, 8.1
+ **Obj-C** | Visual Studio (14+), Xcode  | Free, Extension, WinObjC  | 10.0, 8.1
+ **Oxygene** | Visual Studio (14+), Water  | Paid, Downloadable, ROE  | 10.0, 8.1
