@@ -7,7 +7,7 @@ The Universal Windows Platform has had different versions (from WinRT to UWP) an
  **C++** | Visual Studio (14+)  | Free, Included, Natural  | 10.0, 8.1, 8.0
  **VB** | Visual Studio (14+)  | Free, Included, Natural  | 10.0, 8.1, 8.0
  **JS** | Visual Studio (14+)  | Free, Included, Natural  | 10.0, 8.1, 8.0
- **TS** | Visual Studio (14+)  | Free, Extension, Node  | 10.0, 8.1
+ **TS** | Visual Studio (14+)  | Free, Extension, Node.js  | 10.0, 8.1
  **Java** | Eclipse Java, NetBeans IDE  | Free, Extension, CN1  | 10.0 (NEW!)
  **Python** | Visual Studio (14+)  | Free, Extension, PyUWP  | 10.0 (NEW!)
  **Swift** | Visual Studio (14+), Water  | Free, Downloadable, ROE  | 10.0, 8.1
