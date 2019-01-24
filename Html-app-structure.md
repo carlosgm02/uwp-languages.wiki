@@ -6,7 +6,7 @@ Structure is the same for JavaScript and TypeScript (the two only web scripting 
 These files and folders are inside a Web UWP app project:
 
 * **References**: This project folder includes dlls that are added to the project from local or internet sources, Nuget packages, app dependencies and UWP extensions.
-* **Components**: This folder has the main controls used in the MainPage written into javascript files.
+* **Components**: This folder has the main controls, libraries (like WinJS or React-UWP), fonts and styles used in the MainPage written into javascript files.
 * **Assets**: This folder has all the assets (media) of the app. By default, the manifest file references to this folder for the tile icons, app list icons, splash screen image and the app icon.
 * **App.html**: This file represents the application and it's the one that defines how _Refresh_ (or _iframe_) and _Navigator_ will work for loading MainPage.
 * **App.html.(_x_)**: This code file specifies the redirection and loading of the MainPage (or an online website) by the use of _Refresh_ (or _iframe_) and _Navigator_.
